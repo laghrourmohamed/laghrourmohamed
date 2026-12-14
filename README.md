@@ -26,6 +26,8 @@ Cybersecurity and open source are where I spend my time between features. Right 
   <img src="assets/snake-light.svg" alt="An amber snake moving across a grid, eating dots, under the line: Don't stalk. Everything is private. ;)" width="100%">
 </picture>
 
+[**Play the game →**](https://laghrourmohamed.github.io/laghrourmohamed/)
+
 ## Elsewhere
 
 - **Email**: [laghrourmohamed.pro@gmail.com](mailto:laghrourmohamed.pro@gmail.com)
