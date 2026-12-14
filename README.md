@@ -1,16 +1,12 @@
-# Dhia Eddine Mohamed Laghrour
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img src="assets/header-light.svg" alt="Dhia Eddine Mohamed Laghrour, full-stack developer based in Algeria. I build web applications that hold up under load and under attack." width="100%">
+</picture>
 
-Full-stack developer, based in Algeria.
+I work across the stack: React and Next.js on the front, Node, NestJS, Django and Go on the back. Clean code and secure defaults are the starting point, not the cleanup.
 
-I build web applications end to end — React and Next.js in front, Node, NestJS, Django and Go behind — and I care about the parts that keep a system honest: clean code, secure defaults, and performance that holds up under real traffic.
-
-Cybersecurity and open source are where my time goes when I'm not shipping features.
-
----
-
-## Now
-
-Building secure, scalable web applications.
+Cybersecurity and open source are where I spend my time between features. Right now I'm building secure, scalable web applications.
 
 ## Stack
 
@@ -24,17 +20,9 @@ Building secure, scalable web applications.
 | **Mobile** | Flutter · React Native · Android |
 | **Tools** | Git · Linux · Postman · Figma · Blender · Arduino · Unity · Electron · Zapier · Cypress |
 
-## Find me
+## Elsewhere
 
-- **Email** — [laghrourmohamed0961@gmail.com](mailto:laghrourmohamed0961@gmail.com)
-- **LinkedIn** — [dhia-eddine-mohamed-laghrour](https://linkedin.com/in/dhia-eddine-mohamed-laghrour-8425182a5)
-- **Instagram** — [@dhia_eddine_laghrour](https://instagram.com/dhia_eddine_laghrour)
-- **Discord** — [_dhia](https://discord.gg/_dhia)
-
----
-
-Off the clock, I'm also Spiderman. The web development is not a coincidence.
-
-> The quieter you become, the more you are able to hear.
->
-> — Kali Linux
+- **Email**: [laghrourmohamed0961@gmail.com](mailto:laghrourmohamed0961@gmail.com)
+- **LinkedIn**: [dhia-eddine-mohamed-laghrour](https://linkedin.com/in/dhia-eddine-mohamed-laghrour-8425182a5)
+- **Instagram**: [@dhia_eddine_laghrour](https://instagram.com/dhia_eddine_laghrour)
+- **Discord**: [_dhia](https://discord.gg/_dhia)
