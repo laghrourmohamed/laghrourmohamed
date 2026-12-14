@@ -22,7 +22,7 @@ Cybersecurity and open source are where I spend my time between features. Right 
 
 ## Elsewhere
 
-- **Email**: [laghrourmohamed0961@gmail.com](mailto:laghrourmohamed0961@gmail.com)
+- **Email**: [laghrourmohamed.pro@gmail.com](mailto:laghrourmohamed0961@gmail.com)
 - **LinkedIn**: [dhia-eddine-mohamed-laghrour](https://linkedin.com/in/dhia-eddine-mohamed-laghrour-8425182a5)
 - **Instagram**: [@dhia_eddine_laghrour](https://instagram.com/dhia_eddine_laghrour)
 - **Discord**: [_dhia](https://discord.gg/_dhia)
