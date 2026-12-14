@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img src="assets/header-light.svg" alt="Dhia Eddine Mohamed Laghrour, full-stack developer based in Algeria. I build web applications that hold up under load and under attack." width="100%">
+  <img src="assets/header-light.svg" alt="Dhia Eddine Mohamed Laghrour, full-stack developer based in Germany. I build web applications that hold up under load and under attack." width="100%">
 </picture>
 
 I work across the stack: React and Next.js on the front, Node, NestJS, Django and Go on the back. Clean code and secure defaults are the starting point, not the cleanup.
