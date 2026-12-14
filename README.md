@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img src="assets/header-light.svg" alt="Dhia Eddine Mohamed Laghrour, full-stack developer based in Germany. I build web applications that hold up under load and under attack." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=2">
+  <img src="assets/header-light.svg?v=2" alt="Dhia Eddine Mohamed Laghrour, full-stack developer based in Germany. I build web applications that hold up under load and under attack." width="100%">
 </picture>
 
 I work across the stack: React and Next.js on the front, Node, NestJS, Django and Go on the back. Clean code and secure defaults are the starting point, not the cleanup.
@@ -21,9 +21,9 @@ Cybersecurity and open source are where I spend my time between features. Right 
 | **Tools** | Git · Linux · Postman · Figma · Blender · Arduino · Unity · Electron · Zapier · Cypress |
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg">
-  <img src="assets/snake-light.svg" alt="An amber snake moving across a grid, eating dots, under the line: Don't stalk. Everything is private. ;)" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg?v=2">
+  <img src="assets/snake-light.svg?v=2" alt="An amber snake moving across a grid, eating dots, under the line: Don't stalk. Everything is private. ;)" width="100%">
 </picture>
 
 [**Play the game →**](https://laghrourmohamed.github.io/laghrourmohamed/)
