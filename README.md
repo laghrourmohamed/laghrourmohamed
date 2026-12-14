@@ -20,9 +20,17 @@ Cybersecurity and open source are where I spend my time between features. Right 
 | **Mobile** | Flutter · React Native · Android |
 | **Tools** | Git · Linux · Postman · Figma · Blender · Arduino · Unity · Electron · Zapier · Cypress |
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg">
+  <img src="assets/snake-light.svg" alt="An amber snake moving across a grid, eating dots" width="100%">
+</picture>
+
 ## Elsewhere
 
-- **Email**: [laghrourmohamed.pro@gmail.com](mailto:laghrourmohamed0961@gmail.com)
+- **Email**: [laghrourmohamed.pro@gmail.com](mailto:laghrourmohamed.pro@gmail.com)
 - **LinkedIn**: [dhia-eddine-mohamed-laghrour](https://linkedin.com/in/dhia-eddine-mohamed-laghrour-8425182a5)
 - **Instagram**: [@dhia_eddine_laghrour](https://instagram.com/dhia_eddine_laghrour)
 - **Discord**: [_dhia](https://discord.gg/_dhia)
+
+*Don't stalk. Everything is private. ;)*
