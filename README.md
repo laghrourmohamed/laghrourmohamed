@@ -12,7 +12,7 @@ Cybersecurity and open source are where I spend my time between features. Right 
 
 | Area | Tools |
 |:--|:--|
-| **Frontend** | React · Next.js · Vue · Angular · TypeScript · JavaScript · Tailwind CSS · HTML5 · CSS3 · Framer |
+| **Frontend** | React · Next.js · Vue · Angular · TypeScript · JavaScript · Tailwind CSS · HTML5 · CSS3 · Framer | 
 | **Backend** | Node.js · Express · NestJS · Django · Flask · PHP · Go · .NET · GraphQL · Apache Kafka |
 | **Databases** | MongoDB · PostgreSQL · MySQL · MariaDB · SQLite · Microsoft SQL Server · Oracle · Firebase |
 | **Cloud & DevOps** | AWS · Azure · Docker · Kubernetes · Jenkins · Grafana · Appwrite |
